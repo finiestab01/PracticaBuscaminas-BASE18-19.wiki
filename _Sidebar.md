@@ -1,1 +1,1 @@
-![Mina](C:\Users\alumno1819\Desktop\pro\gitKrako\PracticaBuscaminas-BASE18-19)
+![Mina](C:\Users\alumno1819\Desktop\pro\gitKrako\PracticaBuscaminas-BASE18-19\mina.png)
