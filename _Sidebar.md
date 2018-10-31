@@ -1,1 +1,1 @@
-![Mina](C:\Users\alumno1819\Desktop\pro\gitKrako\PracticaBuscaminas-BASE18-19\mina.png)
+![Mina](https://img4.androidappsapk.co/300/4/2/e/appistic.products.minesweeper.png)
