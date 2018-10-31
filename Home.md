@@ -9,7 +9,7 @@
 ## Contenidos de la Wiki del buscaminas
 
 <ul>
-<li></li>
+<li><a href="https://github.com/finiestab01/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario">Manual de usuario</a></li>
 <li></li>
 <li></li>
 <li></li>
