@@ -3,7 +3,7 @@
 <strong>Fecha: </strong>31/10/2018                        
 <strong>Curso: </strong>2018/2019  
 
-<input type="button" value="JUEGO" href="">
+<input type="button" value="JUEGO" href="https://github.com/finiestab01/PracticaBuscaminas-BASE18-19/tree/master/EjecutableBuscaMinas">
 
 ![Buscaminas](https://github.com/finiestab01/PracticaBuscaminas-BASE18-19/blob/master/Captura.PNG?raw=true)  
 
