@@ -11,6 +11,6 @@
 <ul>
 <li><a href="https://github.com/finiestab01/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario">Manual de usuario</a></li>
 <li><a href="https://github.com/finiestab01/PracticaBuscaminas-BASE18-19/wiki/Manual-de-instalaci%C3%B3n">Manual de instalación</a></li>
-<li></li>
+<li><a href="https://github.com/finiestab01/PracticaBuscaminas-BASE18-19/wiki/Mejoras-Propuestas">Mejoras Propuestas</a></li>
 <li></li>
 </ul>           
