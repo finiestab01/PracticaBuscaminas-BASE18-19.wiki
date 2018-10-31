@@ -2,7 +2,6 @@ Descargar, descomprimir y doble click
 
 <a href="https://github.com/finiestab01/PracticaBuscaminas-BASE18-19/blob/master/EjecutableBuscaMinas.7z?raw=true">DESCARGAR</a>
 <h1>Proceso para crear el .jar</h1>
-<p>Después de haber completado el buscaminas los pasos que he seguido para crear el ejecutable de este son: </p>
 <ol>
 <li>Click derecho de nuevo en mi proyecto y selecciono la opción exportar.</li>
 <li>Expando la carpeta "Java" y hago clic en la opción "Runnable JAR file".</li>
