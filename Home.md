@@ -3,7 +3,7 @@
 <strong>Fecha: </strong>31/10/2018                        
 <strong>Curso: </strong>2018/2019  
 
-<a href="https://github.com/finiestab01/PracticaBuscaminas-BASE18-19/tree/master/EjecutableBuscaMinas">DESCARGAR</a>
+<a href="https://github.com/finiestab01/PracticaBuscaminas-BASE18-19/blob/master/EjecutableBuscaMinas.7z?raw=true">DESCARGAR</a>
 
 ![Buscaminas](https://github.com/finiestab01/PracticaBuscaminas-BASE18-19/blob/master/Captura.PNG?raw=true)  
 
