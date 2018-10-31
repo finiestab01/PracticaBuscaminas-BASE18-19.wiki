@@ -10,7 +10,7 @@ Descargar, descomprimir y doble click
 <h1>Proceso para crear el .exe con launch4j</h1>
 <ol>
 <li>Para ello vamos a descargar launch4j.</li>
-<li>Debemos de indicarle la ruta de nuestro .jar, la ruta donde queremos crear nuestro .exe y si queremos añadirle algún icono.</li>
-<li>También debemos de indicarle la ruta de nuestro jdk e indicarle la versión.</li>
+<li>Debemos de indicarle la ruta de nuestro .jar, la ruta donde queremos crear nuestro .exe y si queremos añadirle algún icono, y además en JRE se le debe indicar la mínima versión para que funcione</li>
+<li>También debemos de indicarle la ruta de nuestro jdkli>
 <li>Por último hacemos click en el disquete para generar nuestro xml y por último click en el engranaje para crear el .exe y ya tendríamos creado nuestro .exe .</li>
 </ol>
